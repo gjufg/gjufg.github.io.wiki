@@ -7,7 +7,7 @@
 
 
 
-    <link rel="stylesheet" href="./my.css">
+    <link rel="stylesheet" href="[./my.css](https://github.com/gjufg/gjufg.github.io/wiki/my.css)">
 
 
 </head>
